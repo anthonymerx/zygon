@@ -2,7 +2,7 @@
 
 **Operate Archimedes' balances, finite area bounds and floating bodies. Read the Greek and Latin conditions.**
 
-[Workshop](https://antonsoo.github.io/zygon/) · [Code: PolyForm Noncommercial](LICENSE) ·
+[Workshop](https://anthonymerx.github.io/zygon/) · [Code: PolyForm Noncommercial](LICENSE) ·
 [Text, images and source licenses](public/sources/NOTICES.txt) · [Model](docs/model.md)
 
 [Public source, hosted build and browser evidence](docs/publication.md)
@@ -16,7 +16,7 @@ operable, then follows the argument into its surviving manuscript evidence.
 
 ## A third more. But has it been proved?
 
-The [parabola room](https://antonsoo.github.io/zygon/parabola.html#pa-bench)
+The [parabola room](https://anthonymerx.github.io/zygon/parabola.html#pa-bench)
 connects _Method_ I's mechanical discovery to _Quadrature_ XXI-XXIV's finite
 triangle account. Find one transferred arm that balances every interior cut,
 then try an endpoint: zero moments cannot determine the arm. The source
@@ -55,7 +55,7 @@ new English and word notes have no independent philological review.
 
 ## It floats. Will it stay upright?
 
-The new [floating-body room](https://antonsoo.github.io/zygon/float.html#fl-bench)
+The new [floating-body room](https://anthonymerx.github.io/zygon/float.html#fl-bench)
 starts with a solid that is balanced upright but unstable. Give it a small tilt:
 equal weight and buoyancy act through different vertical lines, turning it
 farther over. Find its separate **32.3115332°** dry-base equilibrium, then test
@@ -178,7 +178,7 @@ only after checking the active edition and cache inventory.
 Node 24 or newer:
 
 ```sh
-git clone https://github.com/antonsoo/zygon.git && cd zygon
+git clone https://github.com/anthonymerx/zygon.git && cd zygon
 npm ci
 npm run dev
 ```
@@ -242,7 +242,7 @@ and hosted evidence.
 
 ## Contributing and license
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`c4fd3f3`](https://github.com/antonsoo/zygon/tree/c4fd3f3) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`c4fd3f3`](https://github.com/anthonymerx/zygon/tree/c4fd3f3) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Code and new mathematical diagrams are
 PolyForm Noncommercial. Source images, adapted Greek and new teaching text use CC BY 3.0; font
