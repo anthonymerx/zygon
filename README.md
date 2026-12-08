@@ -170,7 +170,8 @@ downloadable source files. Open it from disk or print it to PDF. The production
 site also saves the complete edition for disconnected use; it reports readiness
 only after checking the active edition and cache inventory.
 
-[Saved study](examples/zygon-study.html) · [PDF](examples/zygon-study.pdf) ·
+[Saved study](examples/zygon-study.html) ·
+[Reopen these settings](https://anthonymerx.github.io/zygon/?x=75&h=200&n=8&view=stack&read=5) · [PDF](examples/zygon-study.pdf) ·
 [Balance SVG](examples/zygon-balance.svg) · [Section CSV](examples/zygon-sections.csv)
 
 ## Run locally
