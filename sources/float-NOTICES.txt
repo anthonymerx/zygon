@@ -44,6 +44,6 @@ docs/float-model.md. The paper is a reference, not redistributed content.
 The workshop does not solve the paper's base-crossing extension.
 
 Source identities and image reduction provenance: float-sources.json.
-Code and new diagrams: PolyForm Noncommercial, Copyright (c) 2026 Anthony Mercer.
+Code and new diagrams: PolyForm Noncommercial, Copyright (c) 2026-2027 Anthony Mercer.
 Noto Serif: SIL Open Font License 1.1; fonts/NotoSerif-OFL.txt.
 IBM Plex Sans: SIL Open Font License 1.1; fonts/IBMPlex-OFL.txt.
